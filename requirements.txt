@@ -1,0 +1,8 @@
+openai
+dotenv
+google-genai
+python-dotenv
+openai
+fastapi
+uvicorn
+ollama
